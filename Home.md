@@ -8,6 +8,16 @@
 * complete to active move
 * active to complete move
 
+### Technology:
+* react + TS with airbnb linting
+* openAI integration
+* some UI component library
+* useQuery for handling requests
+* ErrorBoundary
+* graphQL endpoint which connects to DB
+* MongoDB datastore
+* Mongoose driver
+
 ### features:
 
 * use LLM to summarise
