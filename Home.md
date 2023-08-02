@@ -1,32 +1,30 @@
 ### Outline:
 
-* note taking app
-* persist only n records scale
-* store on tick
-* delete a task or mark task as completed.
-* maintain complete history of last n records
-* complete to active move
-* active to complete move
+* not just a todo list app
+* powered by generative AI - LLM falcon40b or GPT openAI
+* auto suggests peer tasks (if a user adds 'book dental appointment' as a task, suggest 'taking medicine' at recurrence as a peer task)
+* combine tasks for higher throughput
+* enhances current task in hand (LLM suggests how to split tasks with efficiency)
+* prioritise and deprioritise tasks with reason
 
 ### Technology:
+
 * react + TS with airbnb linting
+* auth0 authentication
 * openAI integration
-* some UI component library
+* Ant UI component library
 * useQuery for handling requests
 * ErrorBoundary
 * graphQL endpoint which connects to DB
 * MongoDB datastore
-* Mongoose driver
+* Mongoose models
+* Render for webservice
+* Netlify for Client
 
-### features:
+### Functionality:
 
-* use LLM to summarise
-* use LLM to prioritise
-* use LLM to de-prioritise
-* use LLM for suggestions
-
-### learnings:
-
-* auth0 integration
-* airbnb linting
-* GQL backend
+* add only upto 7 tasks (cognitive threshold. source: Miller, Galanter 1960 research paper)
+* can mark task as complete. Eventually removes it.
+* AI - auto-suggest peer task
+* AI - simplify tasks
+* AI - split task
